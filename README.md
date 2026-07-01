@@ -449,12 +449,4 @@ az group delete \
 
 ---
 
-## 📄 Licença
-
-Este repositório é de uso educacional. Sinta-se livre para usar, modificar e compartilhar.
-
----
-
-**Criado com ❤️ para documentar aprendizados sobre Cloud Computing com Azure**
-
 *Última atualização: 2026-07-01*
